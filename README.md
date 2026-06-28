@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineering Student 💻</h3>
 
 <p align="center">
-Passionate about programming, problem-solving, and building useful software.
+Passionate about programming, software development, and continuous learning 🚀
 </p>
 
 ---
@@ -12,43 +12,56 @@ Passionate about programming, problem-solving, and building useful software.
 
 🎓 Second-Year Software Engineering Student
 
-💻 Interested in Software Development and Databases
+💻 Passionate about coding and problem solving
 
-🌱 Currently Learning:
-- Java
-- SQL
-- Data Structures
-- Software Engineering
-
-🚀 Goal:
-Become a professional Software Engineer and build impactful projects.
+🌱 Currently expanding my knowledge in software development and databases
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Languages & Technologies
 
-- Java ☕
-- SQL 🗄️
-- OOP 🔹
-- Database Design 📊
-- Git & GitHub 🌐
-
----
-
-## 📚 Current Focus
-
-- University Projects
-- Improving Coding Skills
-- Learning Best Software Engineering Practices
+- ☕ Java
+- 🐍 Python
+- ⚡ C++
+- 🌐 HTML
+- 🎨 CSS
+- 🗄️ SQL
+- 🔹 Object-Oriented Programming (OOP)
+- 🌿 Git & GitHub
 
 ---
 
-## ✨ Fun Fact
+## 📚 What I've Learned
 
-I believe every line of code is a step toward creating something amazing.
+✔ HTML & CSS
+
+✔ C++
+
+✔ Python
+
+✔ Java
+
+✔ SQL & Database Design
+
+✔ Software Engineering Fundamentals
+
+---
+
+## 🎯 Goals
+
+- Build real-world projects
+- Improve problem-solving skills
+- Learn modern software development practices
+- Contribute to open-source projects
+
+---
+
+## ✨ Quote
+
+> "Code. Learn. Build. Repeat."
 
 ---
 
 <p align="center">
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile 🌸
 </p>
